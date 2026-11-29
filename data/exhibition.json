@@ -1,0 +1,1007 @@
+{
+  "meta": {
+    "title": "DREAMSCAPES",
+    "title_zh": "夢境景觀",
+    "subtitle": "A Geography of Sleep",
+    "subtitle_zh": "睡眠的地理學",
+    "venue": "M+, Level 2, Open Gallery 212",
+    "venue_zh": "M+ 二樓 212 開放展廳",
+    "dates": "5 Dec 2026 — 18 Apr 2027",
+    "area_m2": 631.6,
+    "clear_height_m": 5.5,
+    "curator": "IDDA 4002AEF Group 2026",
+    "note": "Room polygon traced from M+ official L2 map (map-EN-L2-2026-09.svg) at 0.325 m/unit; model area 631 m2. Cross-calibration against the verified 502 m2 Grand Stair gives approx. 604 m2. Clear height 5.5 m is a design assumption (research range 5.2-6.0 m under beams); confirm with M+ technical data sheet before production.",
+    "venue_sources": [
+      "https://webmedia.mplus.org.hk/documents/map-EN-L2-2026-09.svg",
+      "https://www.mplus.org.hk/en/the-building/facts-stats/",
+      "https://audioguide.mplus.org.hk/en/locations/audio-description-for-the-m-plus-building/",
+      "https://www.mplus.org.hk/en/grand-stair/"
+    ]
+  },
+  "room": {
+    "polygon": [
+      [
+        29.97,
+        0
+      ],
+      [
+        1.42,
+        0
+      ],
+      [
+        1.42,
+        1.43
+      ],
+      [
+        0,
+        1.43
+      ],
+      [
+        0,
+        5.71
+      ],
+      [
+        1.43,
+        5.71
+      ],
+      [
+        1.43,
+        7.14
+      ],
+      [
+        12.84,
+        7.14
+      ],
+      [
+        12.84,
+        32.83
+      ],
+      [
+        17.12,
+        32.83
+      ],
+      [
+        17.12,
+        31.4
+      ],
+      [
+        29.97,
+        31.4
+      ]
+    ],
+    "height": 5.5,
+    "walls": [
+      {
+        "id": "north",
+        "a": [
+          1.42,
+          0
+        ],
+        "b": [
+          29.97,
+          0
+        ],
+        "openings": []
+      },
+      {
+        "id": "east",
+        "a": [
+          29.97,
+          0
+        ],
+        "b": [
+          29.97,
+          31.4
+        ],
+        "openings": []
+      },
+      {
+        "id": "south-east",
+        "a": [
+          29.97,
+          31.4
+        ],
+        "b": [
+          17.12,
+          31.4
+        ],
+        "openings": []
+      },
+      {
+        "id": "south-bay-east",
+        "a": [
+          17.12,
+          31.4
+        ],
+        "b": [
+          17.12,
+          32.83
+        ],
+        "openings": []
+      },
+      {
+        "id": "south-bay",
+        "a": [
+          17.12,
+          32.83
+        ],
+        "b": [
+          12.84,
+          32.83
+        ],
+        "openings": [
+          {
+            "from": 1.97,
+            "to": 3.57,
+            "sill": 0,
+            "head": 2.4,
+            "type": "exit"
+          }
+        ]
+      },
+      {
+        "id": "west-arm",
+        "a": [
+          12.84,
+          32.83
+        ],
+        "b": [
+          12.84,
+          7.14
+        ],
+        "openings": []
+      },
+      {
+        "id": "south-top",
+        "a": [
+          12.84,
+          7.14
+        ],
+        "b": [
+          1.43,
+          7.14
+        ],
+        "openings": []
+      },
+      {
+        "id": "west-low",
+        "a": [
+          1.43,
+          7.14
+        ],
+        "b": [
+          1.43,
+          5.71
+        ],
+        "openings": []
+      },
+      {
+        "id": "entry-return-south",
+        "a": [
+          1.43,
+          5.71
+        ],
+        "b": [
+          0,
+          5.71
+        ],
+        "openings": []
+      },
+      {
+        "id": "entry-return-north",
+        "a": [
+          0,
+          1.43
+        ],
+        "b": [
+          1.43,
+          1.43
+        ],
+        "openings": []
+      },
+      {
+        "id": "west-north",
+        "a": [
+          1.43,
+          1.43
+        ],
+        "b": [
+          1.43,
+          0
+        ],
+        "openings": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "prologue",
+        "name": "Threshold / Prologue",
+        "name_zh": "門檻／序言",
+        "color": "#d9d4c8",
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            7.3,
+            0
+          ],
+          [
+            7.3,
+            7.14
+          ],
+          [
+            1.43,
+            7.14
+          ],
+          [
+            1.43,
+            5.71
+          ],
+          [
+            0,
+            5.71
+          ]
+        ]
+      },
+      {
+        "id": "archive",
+        "name": "I. The Dream Archive",
+        "name_zh": "I. 夢的檔案",
+        "color": "#e8e1d2",
+        "polygon": [
+          [
+            7.3,
+            0
+          ],
+          [
+            29.97,
+            0
+          ],
+          [
+            29.97,
+            19
+          ],
+          [
+            12.84,
+            19
+          ],
+          [
+            12.84,
+            7.14
+          ],
+          [
+            7.3,
+            7.14
+          ]
+        ]
+      },
+      {
+        "id": "lab",
+        "name": "II. Dream Lab",
+        "name_zh": "II. 夢境實驗室",
+        "color": "#c9c0b4",
+        "polygon": [
+          [
+            12.84,
+            19
+          ],
+          [
+            29.97,
+            19
+          ],
+          [
+            29.97,
+            31.4
+          ],
+          [
+            17.12,
+            31.4
+          ],
+          [
+            17.12,
+            32.83
+          ],
+          [
+            12.84,
+            32.83
+          ]
+        ]
+      }
+    ],
+    "area_m2": 631.6,
+    "bbox": [
+      29.97,
+      32.83
+    ]
+  },
+  "artworks": [
+    {
+      "id": "fuseli_nightmare",
+      "num": "01",
+      "title": "The Nightmare",
+      "title_zh": "噩夢",
+      "artist": "Henry Fuseli",
+      "year": "1781",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        101.7,
+        127.1,
+        2.1
+      ],
+      "collection": "Detroit Institute of Arts",
+      "image": "assets/artworks/fuseli_nightmare.jpg",
+      "wall": "north",
+      "u": 8.6,
+      "center_y": 1.55,
+      "description": "A sleeping woman lies across a bed while an incubus sits on her chest and a pale horse emerges from the darkness. Fuseli turns the physical pressure of a nightmare into an image of paralysis and dread.",
+      "description_zh": "一名女子橫臥床上，胸口坐著夢魘，黑暗中有白馬探頭。Fuseli 把睡眠癱瘓的壓迫感，化成一幅關於恐懼與無力的圖像。",
+      "curatorial": "The earliest work in the room: the nightmare as a threshold image, a body trapped between sleep and waking.",
+      "credit": "Public domain / image supplied by the student"
+    },
+    {
+      "id": "dechirico_street",
+      "num": "02",
+      "title": "Mystery and Melancholy of a Street",
+      "title_zh": "街道的神秘與憂鬱",
+      "artist": "Giorgio de Chirico",
+      "year": "1914",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        87.5,
+        71.5,
+        3
+      ],
+      "collection": "Private collection",
+      "image": "assets/artworks/dechirico_street.jpg",
+      "wall": "north",
+      "u": 11,
+      "center_y": 1.55,
+      "description": "Long shadows, an empty arcade and a small child running with a hoop create a street that feels remembered rather than seen. The painting is a dream of a city at the hour when reason sleeps.",
+      "description_zh": "長長的影子、空蕩的拱廊，一個推鐵環奔跑的小孩，構成了一條像是「記得」而非「看見」的街道。這是理智入睡時的城市之夢。",
+      "curatorial": "Dream space as architecture: the city becomes a stage set with no audience.",
+      "credit": "Public domain / image supplied by the student"
+    },
+    {
+      "id": "delvaux",
+      "num": "03",
+      "title": "L'Appel de la Nuit (The Call of the Night)",
+      "title_zh": "夜之呼喚",
+      "artist": "Paul Delvaux",
+      "year": "1938",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        110,
+        130,
+        3
+      ],
+      "collection": "National Galleries of Scotland, Edinburgh",
+      "image": "assets/artworks/delvaux.jpg",
+      "wall": "north",
+      "u": 13.9,
+      "center_y": 1.55,
+      "description": "Nude figures stand in a desolate classical landscape among symbolic objects, as if a dream has been staged on an empty theatre set. Desire, fantasy and mystery meet in the moonlight.",
+      "description_zh": "裸身人物站在荒涼的古典風景中，四周散落象徵性物件，像一場在空舞台上演出的夢。慾望、幻想與神秘在月色下相遇。",
+      "curatorial": "Delvaux constructs the dream as a stage: figures are posed, the city is a backdrop, and the viewer is the only spectator.",
+      "credit": "© Paul Delvaux Foundation / image: Art Fund, National Galleries of Scotland"
+    },
+    {
+      "id": "magritte_son",
+      "num": "04",
+      "title": "The Son of Man",
+      "title_zh": "人類之子",
+      "artist": "René Magritte",
+      "year": "1964",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        116,
+        89,
+        3
+      ],
+      "collection": "Private collection",
+      "image": "assets/artworks/magritte_son.jpg",
+      "wall": "north",
+      "u": 16.6,
+      "center_y": 1.55,
+      "description": "A bowler-hatted man stands before a low wall and a cloudy sea, his face hidden by a floating green apple. The concealed face makes identity itself the subject of the dream.",
+      "description_zh": "戴圓頂禮帽的男子站在矮牆與多雲的海前，臉被一顆浮空的青蘋果遮住。被遮蔽的臉，使「身分」本身成為夢的主角。",
+      "curatorial": "The dream as a mask: what we cannot see is exactly what we are asked to look at.",
+      "credit": "© ADAGP, Paris / image supplied by the student"
+    },
+    {
+      "id": "magritte_golconda",
+      "num": "05",
+      "title": "Golconda",
+      "title_zh": "戈爾孔達",
+      "artist": "René Magritte",
+      "year": "1953",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        80,
+        100.3,
+        3
+      ],
+      "collection": "The Menil Collection, Houston",
+      "image": "assets/artworks/magritte_golconda.jpg",
+      "wall": "north",
+      "u": 19.4,
+      "center_y": 1.55,
+      "description": "Identical men in dark coats hang in the sky above a neat town, suspended between rain and gravity. The scene is impossible, yet painted with the calm logic of a dream.",
+      "description_zh": "穿深色大衣、長相相同的男人如雨般懸浮在整齊的城鎮上空，既非落下也不上升。景象不可能，卻以夢的冷靜邏輯畫成。",
+      "curatorial": "Repetition and weightlessness: the dream as a system that follows its own physics.",
+      "credit": "© ADAGP, Paris / image supplied by the student"
+    },
+    {
+      "id": "dali_persistence",
+      "num": "06",
+      "title": "The Persistence of Memory",
+      "title_zh": "記憶的堅持",
+      "artist": "Salvador Dalí",
+      "year": "1931",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        24.1,
+        33,
+        3
+      ],
+      "collection": "The Museum of Modern Art, New York",
+      "image": "assets/artworks/dali_persistence.jpg",
+      "wall": "east",
+      "u": 2.3,
+      "center_y": 1.5,
+      "description": "Soft watches melt over a barren landscape, a tree and a strange sleeping face. Time loses its hardness; objects become as elastic as memory.",
+      "description_zh": "柔軟的鐘錶在荒涼風景、枯樹與奇異的睡眠臉孔上融化。時間失去堅硬的外殼，物件變得像記憶一樣有彈性。",
+      "curatorial": "A small painting with a long shadow: the most famous dream-image in the room, hung low and intimately.",
+      "credit": "© Salvador Dalí, Gala-Salvador Dalí Foundation / image supplied by the student"
+    },
+    {
+      "id": "dali_bee",
+      "num": "07",
+      "title": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+      "title_zh": "蜜蜂、石榴與醒來前一秒的夢",
+      "artist": "Salvador Dalí",
+      "year": "1944",
+      "medium": "Oil on plywood panel",
+      "medium_zh": "木板油彩",
+      "dims": [
+        51,
+        41,
+        3
+      ],
+      "collection": "Museo Nacional Thyssen-Bornemisza, Madrid",
+      "image": "assets/artworks/dali_bee.jpg",
+      "wall": "east",
+      "u": 4.4,
+      "center_y": 1.5,
+      "description": "A sleeping nude floats above a rock while a bee, tigers and a fish burst from a pomegranate. A tiny sensory event becomes a cascade of dream images.",
+      "description_zh": "沉睡的裸身人物漂浮在岩石上，蜜蜂、老虎與魚從石榴中爆發而出。一個微小的感官刺激，變成一連串夢的圖像。",
+      "curatorial": "The dream as a chain reaction: sound becomes image, image becomes fear.",
+      "credit": "© Salvador Dalí, Gala-Salvador Dalí Foundation / image supplied by the student"
+    },
+    {
+      "id": "ernst_nightingale",
+      "num": "08",
+      "title": "Two Children Are Threatened by a Nightingale",
+      "title_zh": "兩個小孩被夜鶯威脅",
+      "artist": "Max Ernst",
+      "year": "1924",
+      "medium": "Oil on wood with wood elements and printed paper",
+      "medium_zh": "木板油彩、木製構件及印刷紙本",
+      "dims": [
+        69.8,
+        57.1,
+        11.4
+      ],
+      "collection": "The Museum of Modern Art, New York",
+      "image": "assets/artworks/ernst_nightingale.jpg",
+      "wall": "east",
+      "u": 6.8,
+      "center_y": 1.55,
+      "description": "A painted scene of a child, a house and a running figure is combined with a real wooden gate, a knob and a bird. Ernst turns a childhood fever into an object that can be touched.",
+      "description_zh": "畫中的小孩、小屋與奔跑人物，與真實的木閘門、門鈕和小鳥結合。Ernst 把童年的高燒，變成一件可以觸摸的物件。",
+      "curatorial": "The relief breaks the picture plane: a dream that literally projects into the gallery.",
+      "credit": "© ADAGP, Paris / image supplied by the student"
+    },
+    {
+      "id": "kahlo_water",
+      "num": "09",
+      "title": "What the Water Gave Me",
+      "title_zh": "水給我的東西",
+      "artist": "Frida Kahlo",
+      "year": "1938",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        91,
+        70.5,
+        3
+      ],
+      "collection": "Private collection",
+      "image": "assets/artworks/kahlo_water.jpg",
+      "wall": "east",
+      "u": 9.4,
+      "center_y": 1.5,
+      "description": "A bathtub becomes a container for memories: feet, flowers, a skyscraper, a dead bird and the artist's own body. The surface of the water is a mirror for the subconscious.",
+      "description_zh": "浴缸成為記憶的容器：雙腳、花朵、摩天大樓、死鳥與藝術家自己的身體。水面是一面照見潛意識的鏡子。",
+      "curatorial": "Water as archive: the dream is not above us but around the body, in the bath.",
+      "credit": "© Banco de México Diego Rivera Frida Kahlo Museums Trust / image supplied by the student"
+    },
+    {
+      "id": "varo_juggler",
+      "num": "10",
+      "title": "The Juggler (The Magician)",
+      "title_zh": "雜耍者（魔術師）",
+      "artist": "Remedios Varo",
+      "year": "1956",
+      "medium": "Oil and inlaid mother-of-pearl on board",
+      "medium_zh": "木板油彩、鑲嵌珍珠母",
+      "dims": [
+        91,
+        122,
+        3
+      ],
+      "collection": "The Museum of Modern Art, New York",
+      "image": "assets/artworks/varo_juggler.jpg",
+      "wall": "east",
+      "u": 12.2,
+      "center_y": 1.5,
+      "description": "A magician on a travelling platform performs for strange figures and objects. Varo's private cosmology turns the dream into a ritual with its own rules and instruments.",
+      "description_zh": "魔術師在移動平台上為奇異的人物與物件表演。Varo 的私人宇宙學，把夢變成一場有自己規則與器具的儀式。",
+      "curatorial": "Dream as craft: the artist as juggler, keeping incompatible realities in the air.",
+      "credit": "© Remedios Varo / image supplied by the student"
+    },
+    {
+      "id": "dali_anthony",
+      "num": "11",
+      "title": "The Temptation of Saint Anthony",
+      "title_zh": "聖安東尼的誘惑",
+      "artist": "Salvador Dalí",
+      "year": "1946",
+      "medium": "Oil on canvas",
+      "medium_zh": "布面油彩",
+      "dims": [
+        89.5,
+        119.5,
+        3
+      ],
+      "collection": "Musées royaux des Beaux-Arts de Belgique, Brussels",
+      "image": "assets/artworks/dali_anthony.jpg",
+      "wall": "east",
+      "u": 15.1,
+      "center_y": 1.5,
+      "description": "A solitary saint holds up a cross as towering creatures on impossibly long legs approach across the desert. Temptation becomes a procession of dream-beasts.",
+      "description_zh": "孤獨的聖人舉起十字架，沙漠中一群踩著不可能長腿的巨大生物列隊而來。誘惑變成一支夢中異獸的遊行。",
+      "curatorial": "The desert as dream-space: desire approaches slowly, on stilts.",
+      "credit": "© Salvador Dalí, Gala-Salvador Dalí Foundation / image supplied by the student"
+    },
+    {
+      "id": "lijn_solar",
+      "num": "12",
+      "title": "Sweet Solar Dreams",
+      "title_zh": "甜美的太陽之夢",
+      "artist": "Liliane Lijn",
+      "year": "2002 / 2022–23",
+      "medium": "Triptych of luminous, voice-interactive sculptures; video projection and sound",
+      "medium_zh": "三聯發光、聲音互動雕塑；錄像投影與聲音",
+      "dims": [
+        100,
+        360,
+        100
+      ],
+      "collection": "Artist collection / courtesy of the artist",
+      "image": "assets/artworks/lijn_solar.jpg",
+      "wall": "object",
+      "u": 0,
+      "center_y": 0,
+      "description": "Three luminous pillow-sculptures cradle bronze heads, each surrounded by feathers, rags or light. A video and a six-minute sound piece make the sleeping brain visible; live voice is one of the work's materials.",
+      "description_zh": "三個發光枕頭雕塑托著銅製頭像，分別被羽毛、布碎與光包圍。錄像與六分鐘聲音作品使沉睡的腦變得可見；觀眾的聲音也是作品的材料。",
+      "curatorial": "The lab's opening work: sleep is not private, it can be lit, heard and answered.",
+      "credit": "© Liliane Lijn / image supplied by the student"
+    },
+    {
+      "id": "communal_dreams",
+      "num": "13",
+      "title": "Hotel Room #2: Communal Dreams",
+      "title_zh": "酒店房間 #2：共同夢境",
+      "artist": "Carsten Höller, Adam Haar and Seth Riskin",
+      "year": "2025",
+      "medium": "Participatory sleeping environment / installation",
+      "medium_zh": "參與式睡眠環境／裝置",
+      "dims": [
+        260,
+        380,
+        340
+      ],
+      "collection": "Project commission",
+      "image": "assets/artworks/communal_dreams.jpg",
+      "wall": "object",
+      "u": 0,
+      "center_y": 0,
+      "description": "Three aluminium sleeping cylinders converge beneath a bright central dome, pulsing with red light and spatial sound timed to the threshold of sleep. Three visitors at a time can lie down inside the work; the dream becomes the material it leaves behind.",
+      "description_zh": "三個鋁製睡眠圓筒在明亮穹頂下匯聚，紅光與空間聲音以入睡門檻的節奏脈動。每次可讓三位觀眾躺進作品之中；夢本身成為作品留下的材料。",
+      "curatorial": "The gallery becomes a bedroom; the visitor's own sleep is the material.",
+      "credit": "© the artists / image supplied by the student"
+    },
+    {
+      "id": "rehearsal_room",
+      "num": "14",
+      "title": "Rehearsal Room",
+      "title_zh": "排練室",
+      "artist": "Nicole L'Huillier",
+      "year": "2025–26",
+      "medium": "Sound installation, recorded dream reports and immersive audio",
+      "medium_zh": "聲音裝置、夢境口述錄音與沉浸式音響",
+      "dims": [
+        300,
+        480,
+        480
+      ],
+      "collection": "Commission",
+      "image": "assets/artworks/rehearsal_room.jpg",
+      "wall": "object",
+      "u": 0,
+      "center_y": 0,
+      "description": "Visitors are invited to rest and listen to an environment built from dream reports, vibration and collective imagination. The work rehearses sleep as a social, sonic practice.",
+      "description_zh": "觀眾受邀躺下、休息，聆聽由夢境口述、震動與集體想像構成的環境。作品把睡眠排練成一種社會性的聲音實踐。",
+      "curatorial": "Listening as collective dreaming: the room is a score for resting together.",
+      "credit": "© Nicole L'Huillier / image supplied by the student"
+    },
+    {
+      "id": "viola_dreamers",
+      "num": "15",
+      "title": "The Dreamers",
+      "title_zh": "做夢的人",
+      "artist": "Bill Viola",
+      "year": "2013",
+      "medium": "Multi-channel video installation (colour, sound)",
+      "medium_zh": "多頻道錄像裝置（彩色、有聲）",
+      "dims": [
+        350,
+        650,
+        650
+      ],
+      "collection": "Bill Viola Studio",
+      "image": "assets/artworks/viola_dreamers.jpg",
+      "wall": "object",
+      "u": 0,
+      "center_y": 0,
+      "description": "Seven people lie fully clothed at the bottom of a streambed, eyes closed, while water ripples over their bodies across seven vertical screens. Four-channel water sound fills a dark 6.5 × 6.5 m room; breath and time are suspended.",
+      "description_zh": "七個人衣著完整地躺在河床底部，閉上眼睛；水波在七個垂直螢幕上流過身體，四聲道水聲填滿 6.5 × 6.5 米的黑暗房間。呼吸與時間都被懸置。",
+      "curatorial": "The final room: the visitor becomes a body underwater, held between the dream and the surface.",
+      "credit": "© Bill Viola Studio / image supplied by the student"
+    }
+  ],
+  "objects": {
+    "intro_wall": {
+      "center": [
+        4.3,
+        2.6
+      ],
+      "size": [
+        0.25,
+        4.8,
+        4.2
+      ],
+      "height": 4.8,
+      "texture": "intro"
+    },
+    "partition": {
+      "center": [
+        16.15,
+        19
+      ],
+      "size": [
+        7.1,
+        3.8,
+        0.25
+      ],
+      "height": 3.8,
+      "texture": "chapter2"
+    },
+    "benches": [
+      {
+        "pos": [
+          18.8,
+          3.55
+        ],
+        "size": [
+          3,
+          0.55
+        ],
+        "rot": 0
+      },
+      {
+        "pos": [
+          20.7,
+          10.3
+        ],
+        "size": [
+          2.6,
+          0.55
+        ],
+        "rot": 0
+      },
+      {
+        "pos": [
+          20.7,
+          16
+        ],
+        "size": [
+          2.6,
+          0.55
+        ],
+        "rot": 0
+      },
+      {
+        "pos": [
+          14.8,
+          13.2
+        ],
+        "size": [
+          1.8,
+          0.5
+        ],
+        "rot": 90
+      },
+      {
+        "pos": [
+          20.2,
+          29.9
+        ],
+        "size": [
+          3.2,
+          0.55
+        ],
+        "rot": 0
+      }
+    ],
+    "poufs": [
+      [
+        16.25,
+        9.5
+      ],
+      [
+        16.25,
+        16.7
+      ],
+      [
+        22.5,
+        13.7
+      ]
+    ],
+    "reading_table": {
+      "pos": [
+        14.9,
+        17.3
+      ],
+      "size": [
+        2.1,
+        0.9
+      ],
+      "rot": 0
+    },
+    "reading_stools": [
+      [
+        13.95,
+        17.3
+      ],
+      [
+        15.85,
+        17.3
+      ]
+    ],
+    "tactile_console": {
+      "pos": [
+        2.55,
+        6.88
+      ],
+      "size": [
+        1.3,
+        0.55
+      ],
+      "rot": 0
+    },
+    "coat_rack": {
+      "pos": [
+        2,
+        1.1
+      ]
+    },
+    "pod": {
+      "pos": [
+        15.7,
+        22
+      ],
+      "size": [
+        5.2,
+        5.2
+      ],
+      "rot": 0
+    },
+    "lijn_plinths": [
+      [
+        25.65,
+        21.35
+      ],
+      [
+        27.15,
+        20.75
+      ],
+      [
+        28.65,
+        21.35
+      ]
+    ],
+    "rehearsal": {
+      "center": [
+        20.9,
+        22.9
+      ],
+      "radius": 2.08
+    },
+    "vid_box": {
+      "min": [
+        23.2,
+        24.8
+      ],
+      "max": [
+        29.7,
+        31.3
+      ],
+      "height": 3.5
+    },
+    "kiosk": {
+      "pos": [
+        13.55,
+        28.9
+      ],
+      "size": [
+        0.9,
+        0.65
+      ],
+      "rot": 0
+    },
+    "dream_wall": {
+      "x": 12.86,
+      "z0": 25.2,
+      "z1": 29.2,
+      "y0": 1.2,
+      "y1": 3.5
+    },
+    "exit_door": {
+      "x": 14.35,
+      "z": 32.8,
+      "w": 1.6,
+      "h": 2.4
+    }
+  },
+  "wall_texts": {
+    "intro": {
+      "eyebrow": "M+ · LEVEL 2 · OPEN GALLERY 212",
+      "title": "DREAMSCAPES",
+      "title_zh": "夢境景觀",
+      "subtitle": "A Geography of Sleep",
+      "subtitle_zh": "睡眠的地理學",
+      "body": "Sleep is not an absence of time. It is a place.",
+      "body_zh": "睡眠不是時間的空白，而是一個地方。",
+      "body2": "This exhibition imagines the gallery as a house between waking and sleep. In the first rooms, paintings keep dream-images the way memory keeps a room. Beyond the threshold, light, sound and your own body are invited to make a dream that can be shared.",
+      "body2_zh": "本展把展廳設想為一座介於清醒與睡眠之間的房子。前半部，繪畫像記憶一樣替我們保存夢的圖像；穿過門檻之後，光、聲音與你的身體將被邀請，共同製造一場可以被分享的夢。",
+      "instruction": "Please walk slowly. 請慢行。",
+      "date": "5 DEC 2026 — 18 APR 2027",
+      "curator": "Curated by IDDA 4002AEF Group · 2026"
+    },
+    "chapter1": {
+      "eyebrow": "I",
+      "title": "THE DREAM ARCHIVE",
+      "title_zh": "夢的檔案",
+      "body": "Painting is an archaeology of sleep. The images in this room do not explain dreams; they preserve their surfaces—fear, desire, repetition, lightness and weight.",
+      "body_zh": "繪畫是睡眠的考古學。這個空間裡的圖像不急著解釋夢，而是保存夢的表面——恐懼、慾望、重複、輕與重。"
+    },
+    "chapter2": {
+      "eyebrow": "II",
+      "title": "DREAM LAB",
+      "title_zh": "夢境實驗室",
+      "body": "If a dream can be lit, recorded, measured or shared, is it still private? In this darker room, the works need your body: rest here, listen, speak, sleep for a while.",
+      "body_zh": "如果夢可以被照亮、錄音、測量或分享，它還是私人的嗎？在較暗的展廳裡，作品需要你的身體：休息、聆聽、說話，或睡一會。"
+    },
+    "exit": {
+      "eyebrow": "EPILOGUE",
+      "title": "WAKING",
+      "title_zh": "醒來",
+      "body": "You have been walking through someone else's dream. Or perhaps your own.",
+      "body_zh": "你剛剛走過的，是別人的夢，還是自己的？"
+    }
+  },
+  "tour": [
+    {
+      "title": "01 · Threshold",
+      "title_zh": "01 · 門檻",
+      "pos": [
+        0.24,
+        3.57
+      ],
+      "look": [
+        4.2,
+        2.35
+      ],
+      "text": "Enter beneath the dark timber doors. The huge wall text holds the title and the first instruction: slow down."
+    },
+    {
+      "title": "02 · The Dream Archive",
+      "title_zh": "02 · 夢的檔案",
+      "pos": [
+        8.2,
+        5.5
+      ],
+      "look": [
+        15,
+        0.8
+      ],
+      "text": "The north wall gathers five dream-images. Frames are hung on a 1.55 m centre line with generous space between them—like memories that should not touch."
+    },
+    {
+      "title": "03 · The Long Wall",
+      "title_zh": "03 · 長牆",
+      "pos": [
+        20,
+        8.8
+      ],
+      "look": [
+        29.9,
+        10.5
+      ],
+      "text": "Six works run along the east wall. Small paintings are hung low; the largest works are given the widest berths. Benches face the wall, not the centre."
+    },
+    {
+      "title": "04 · Threshold II",
+      "title_zh": "04 · 第二道門檻",
+      "pos": [
+        23.8,
+        16.4
+      ],
+      "look": [
+        18.5,
+        24
+      ],
+      "text": "A 3.8 m partition divides the archive from the lab. The opening is 10.5 m wide: you feel the room change before you see it."
+    },
+    {
+      "title": "05 · Dream Lab",
+      "title_zh": "05 · 夢境實驗室",
+      "pos": [
+        18.5,
+        20.4
+      ],
+      "look": [
+        27,
+        21.6
+      ],
+      "text": "In the darker half, works are lit from within. Pillow-sculptures, a sleeping pod and a circle of speakers turn the visitor into a participant."
+    },
+    {
+      "title": "06 · The Last Room",
+      "title_zh": "06 · 最後的房間",
+      "pos": [
+        21.4,
+        29
+      ],
+      "look": [
+        26.5,
+        30.2
+      ],
+      "text": "Bill Viola's submerged figures close the sequence. The exit is beside you; the daylight outside is the final exhibit."
+    }
+  ],
+  "credits": {
+    "design": "Exhibition design, 3D prototype and plans: [Student name]",
+    "software": "Three.js r160, Python/Pillow, hand-drawn layout data",
+    "image_note": "Artwork images are low-resolution reference images supplied in the course PDF, used here for a non-commercial academic prototype. Replace with licensed images before public use."
+  }
+}

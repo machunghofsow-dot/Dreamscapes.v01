@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DREAMSCAPES — M+ 212 Open Gallery · Virtual Exhibition</title>
+<meta name="description" content="A browser-based 3D exhibition prototype: DREAMSCAPES, M+ Level 2, Open Gallery 212.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23171512'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='%23e7a37e' font-family='Georgia'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/build/three.module.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="3D view of the Dreamscapes exhibition"></canvas></canvas>
+  <div id="vignette"></div>
+
+  <!-- ============ LOADING ============ -->
+  <div id="loading" role="status" aria-live="polite">
+    <div class="load-inner">
+      <div class="load-kicker">M+ · LEVEL 2 · OPEN GALLERY 212</div>
+      <h1 class="load-title">DREAMSCAPES</h1>
+      <div class="load-zh">夢境景觀</div>
+      <div class="load-rule"><i></i></div>
+      <div class="load-sub">A Geography of Sleep · 睡眠的地理學</div>
+      <div class="load-bar"><span id="load-progress" style="width: 100%;"></span></div>
+      <div class="load-status" id="load-status">Preparing the rooms…</div>
+    </div>
+  </div>
+
+  <!-- ============ TOP BAR ============ -->
+  <header id="topbar">
+    <div class="brand">
+      <div class="brand-title">DREAMSCAPES</div>
+      <div class="brand-sub">夢境景觀 · M+ 212</div>
+    </div>
+    <nav class="actions" aria-label="Exhibition controls">
+      <button id="btn-tour" class="btn ghost" title="Curator's tour">Tour</button>
+      <button id="btn-view" class="btn ghost" title="Switch between walk and overview">Overview</button>
+      <button id="btn-plan" class="btn ghost" title="Floor plan">Floor plan</button>
+      <button id="btn-sound" class="btn ghost" title="Soundscape on/off" aria-pressed="false"><span class="ico">♪</span> Sound</button>
+      <button id="btn-about" class="btn ghost" title="About the exhibition">Info</button>
+    </nav>
+  </header>
+
+  <!-- ============ WALK HUD ============ -->
+  <div id="hud" class="hud">
+    <div class="hud-location"><span id="hud-zone">Threshold / 門檻</span><span class="hud-dot"></span><span id="hud-mode">WALK</span></div>
+    <div class="hud-help"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · drag to look · <kbd>Shift</kbd> run · click a work for its label</div>
+  </div>
+
+  <div id="crosshair" aria-hidden="true"><span></span></div>
+  <div id="tooltip" role="tooltip"></div>
+
+  <!-- ============ MINI MAP ============ -->
+  <div id="minimap-wrap" class="minimap-wrap">
+    <canvas id="minimap" width="360" height="400" aria-label="Miniature floor plan"></canvas>
+    <div class="minimap-caption"><span>L2 · ROOM 212</span><span>N ↑</span></div>
+  </div>
+
+  <!-- ============ INFO PANEL ============ -->
+  <aside id="panel" class="panel" aria-hidden="true">
+    <button id="panel-close" class="panel-close" aria-label="Close label">×</button>
+    <div class="panel-scroll">
+      <div class="panel-eyebrow" id="p-eyebrow">OBJECT LABEL</div>
+      <div class="panel-image"><img id="p-image" alt=""><div class="panel-image-shade"></div><div class="panel-num" id="p-num"></div></div>
+      <h2 id="p-title"></h2>
+      <div id="p-title-zh" class="panel-title-zh"></div>
+      <div class="panel-meta" id="p-meta"></div>
+      <div class="panel-dims" id="p-dims"></div>
+      <p class="panel-desc" id="p-desc"></p>
+      <p class="panel-desc zh" id="p-desc-zh"></p>
+      <div class="panel-note"><span>CURATORIAL NOTE</span><p id="p-curatorial"></p></div>
+      <div class="panel-actions">
+        <button id="p-listen" class="btn solid small">▶ Listen · EN</button>
+        <button id="p-listen-zh" class="btn ghost small">▶ 廣東話</button>
+      </div>
+      <div class="panel-credit" id="p-credit"></div>
+      <div class="panel-special" id="p-special"></div>
+    </div>
+  </aside>
+
+  <!-- ============ TOUR BAR ============ -->
+  <div id="tourbar" class="tourbar" aria-hidden="true">
+    <div class="tour-count" id="tour-count">01 / 06</div>
+    <div class="tour-copy">
+      <div class="tour-title" id="tour-title"></div>
+      <p id="tour-text"></p>
+    </div>
+    <div class="tour-nav">
+      <button id="tour-prev" class="btn ghost small">←</button>
+      <button id="tour-next" class="btn solid small">Next →</button>
+      <button id="tour-exit" class="btn ghost small">Free explore</button>
+    </div>
+  </div>
+
+  <!-- ============ INTRO MODAL ============ -->
+  <div id="intro-modal" class="modal open" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+    <div class="modal-card intro-card">
+      <div class="intro-top">
+        <div class="intro-kicker">M+ · L2 · OPEN GALLERY 212 · 5 DEC 2026 — 18 APR 2027</div>
+        <h1 id="intro-title">DREAMSCAPES</h1>
+        <div class="intro-zh">夢境景觀</div>
+        <div class="intro-sub">A Geography of Sleep · 睡眠的地理學</div>
+      </div>
+      <div class="intro-grid">
+        <p class="intro-lead">Sleep is not an absence of time. It is a place.</p>
+        <p class="intro-lead zh">睡眠不是時間的空白，而是一個地方。</p>
+        <p class="intro-body">This virtual prototype reconstructs Room 212 of M+, from its L-shaped plan to the rhythm of its wall texts. Move through two rooms: an archive of painted dreams, and a laboratory where dreams are lit, spoken and shared.</p>
+        <p class="intro-body zh">這個虛擬原型以 M+ 212 開放展廳的 L 形平面為基礎，重建展覽的牆面、燈光與節奏。展覽分為兩個空間：一個收藏繪畫之夢的檔案室，以及一個讓夢被照亮、訴說和分享的實驗室。</p>
+        <div class="intro-how">
+          <div><b>Walk</b><span>W A S D / arrow keys, drag to look. Shift to run.</span></div>
+          <div><b>Look closer</b><span>Click any artwork for its label and an audio guide.</span></div>
+          <div><b>Interact</b><span>Speak to the light work, record a dream, listen in the circle.</span></div>
+        </div>
+      </div>
+      <div class="intro-foot">
+        <button id="intro-tour" class="btn ghost">Start curator's tour</button>
+        <button id="intro-enter" class="btn solid big">Enter exhibition →</button>
+      </div>
+      <div class="intro-note">A student exhibition-design prototype · IDDA 4002AEF · Not an official M+ exhibition</div>
+    </div>
+  </div>
+
+  <!-- ============ DREAM RECORDER MODAL ============ -->
+  <div id="dream-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="dream-title">
+    <div class="modal-card small-card">
+      <button class="modal-x" data-close="dream-modal">×</button>
+      <div class="panel-eyebrow">INTERACTIVE · 互動</div>
+      <h2 id="dream-title">Leave a dream on the wall</h2>
+      <p class="modal-lead">Write one image, sound or feeling you remember from a dream. It will appear, anonymously, on the Dream Archive wall in the gallery.</p>
+      <textarea id="dream-input" maxlength="140" placeholder="I was walking through a house made of rain…"></textarea>
+      <div class="dream-foot"><span id="dream-count">0 / 140</span><button id="dream-submit" class="btn solid">Add to the wall</button></div>
+    </div>
+  </div>
+
+  <!-- ============ FLOOR PLAN MODAL ============ -->
+  <div id="plan-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="plan-title">
+    <div class="modal-card wide-card">
+      <button class="modal-x" data-close="plan-modal">×</button>
+      <div class="panel-eyebrow">PROTOTYPE MATERIAL · i</div>
+      <h2 id="plan-title">Floor plan · schematic / A3 sheet</h2>
+      <div class="plan-flex">
+        <canvas id="plan-canvas" width="1200" height="1300"></canvas>
+        <div class="plan-legend">
+          <h3>Legend</h3>
+          <div class="leg"><i style="background:#e8e1d2"></i>I. The Dream Archive</div>
+          <div class="leg"><i style="background:#c9c0b4"></i>II. Dream Lab</div>
+          <div class="leg"><i style="background:#d9d4c8"></i>Threshold / Prologue</div>
+          <div class="leg"><i class="dot"></i>Artwork (numbered)</div>
+          <div class="leg"><i class="door"></i>Entry / exit</div>
+          <hr>
+          <p><b>Room 212, L2</b><br>L-shaped open gallery<br>≈ 30.0 × 32.8 m overall<br>Area ≈ 631 m²<br>Clear height 5.5 m (design assumption)</p>
+          <p class="tiny">Traced from the M+ official L2 visitor map. Verify all dimensions against M+ technical drawings before fabrication.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT MODAL ============ -->
+  <div id="about-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <div class="modal-card about-card">
+      <button class="modal-x" data-close="about-modal">×</button>
+      <div class="panel-eyebrow">ABOUT THE PROTOTYPE</div>
+      <h2 id="about-title">DREAMSCAPES<br><span>夢境景觀</span></h2>
+      <div class="about-cols">
+        <div>
+          <h3>Concept</h3>
+          <p>Dreams are usually described as escapes from space, but they are also places with their own architecture: thresholds, corridors, archives, laboratories. This exhibition turns M+ Room 212 into a house between waking and sleep. The northern half is a white, daylit archive of painted dream-images; the southern half is a darker lab where light, voice, rest and sound are the media.</p>
+          <p class="zh">夢常被形容為逃離空間，但夢本身也有建築：門檻、走廊、檔案室、實驗室。本展把 M+ 212 展廳變成一座位於清醒與睡眠之間的房子。北半部是明亮的繪畫檔案；南半部是較暗的實驗室，以光、聲音、休息與身體作為媒介。</p>
+        </div>
+        <div>
+          <h3>Design moves</h3>
+          <ul>
+            <li><b>Threshold.</b> Entry compressed by a dark timber portal; a 4.8 m wall text faces you before the room releases.</li>
+            <li><b>Centre line.</b> Paintings hung at 1.50–1.55 m; benches face the walls, not the centre.</li>
+            <li><b>Two climates.</b> White gallery 5.5 m high → 3.8 m partition → darker, self-lit lab.</li>
+            <li><b>Scale.</b> Frames are sized to the real dimensions of each work, from 24 × 33 cm to 145 × 130 cm.</li>
+          </ul>
+          <h3>Credits</h3>
+          <p class="tiny">Exhibition design and 3D prototype: [Student name] · IDDA 4002AEF Exhibition and Curatorial Studies · 2026. Artwork images are low-resolution reference images supplied in the course PDF and are used for non-commercial academic critique only. Replace with licensed images before public use. Room plan traced from the M+ official L2 map; venue dimensions must be confirmed with M+.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MOBILE LOOK / MOVE ============ -->
+  <div id="mobile-controls" aria-hidden="true">
+    <div class="dpad">
+      <button data-move="up">▲</button>
+      <button data-move="left">◀</button>
+      <button data-move="down">▼</button>
+      <button data-move="right">▶</button>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" class="">Walk forward. 向前走。</div>
+  <div id="sr-status" class="sr-only" aria-live="polite"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+
+
+</body></html>
